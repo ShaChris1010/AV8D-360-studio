@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.mp4
+*.mov
+*.insv
+*.insp
+*.lrv
+*.wav
+*.mp3
+*.jpg
+*.png
+!docs/img/*.png
+.DS_Store
+Thumbs.db

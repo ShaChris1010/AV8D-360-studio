@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "av8d-360-studio",
+  "description": "AV8D-360-studio: agent skill for editing flat and 360 video in Insta360 Studio.",
+  "owner": { "name": "ShaChris1010" },
+  "plugins": [
+    {
+      "name": "av8d-360-studio",
+      "description": "Agent-operated Insta360 Studio editing for flat and 360 video, with post-processing tools.",
+      "source": "./",
+      "category": "productivity",
+      "keywords": ["insta360", "360-video", "video-editing", "computer-use"]
+    }
+  ]
+}
