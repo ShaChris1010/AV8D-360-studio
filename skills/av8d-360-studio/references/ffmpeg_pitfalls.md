@@ -25,6 +25,9 @@
 | `-filter_complex_script` no longer exists in 9.1 (reports Unrecognized option and Error splitting the argument list) | The old form fails | Use `-/filter_complex <file>` |
 | Filter graph output without `-map` (9.1) | A labeled output aborts with unconnected; once it came out as the raw fisheye (cause not reproduced) | Always `-map "[o]"` for a filter graph output; add `-update 1` when outputting a single image |
 | `showinfo` with `-v error` | No output at all (retested, 0 lines) | Use `-hide_banner` instead |
+| Assembling frames with `-i x_%03d.png` from a folder reused across versions | The reader also picks up leftover frames of a previous, longer version (a closing card showed up in the opening for a quarter of a second) | Add `-frames:v n` with the exact frame count, or write each version into a fresh folder |
+| A voice track placed with `adelay` inside a filter graph that also has dozens of `overlay` layers | The audio is cut off at the first delayed segment (in one case at about 13 s) with no error | Mix the audio into a separate wav first, then mux it with the picture |
+| Lip-sync pieces returned slightly shorter than sent, joined with `-shortest` | About 0.2 s of speech is cut from the end of each segment | Pad each piece with `tpad=stop_mode=clone` to its original length and cap the output with `-t <segment length>`; see `ai_generated_shots.md`, section 10 |
 
 ## 2. Encoding, color tagging and segment assembly
 

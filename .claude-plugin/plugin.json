@@ -1,7 +1,7 @@
 {
   "name": "av8d-360-studio",
   "description": "Single entry point for video work: let an AI agent edit flat and 360 video in Insta360 Studio (Windows and macOS) through computer use, with house rules, selection and review procedure, editing and directing grammar, vertical-short techniques, cinematic camera-move recipes and cross-platform ffmpeg post tools.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": { "name": "ShaChris1010" },
   "license": "MIT",
   "keywords": ["insta360", "360-video", "video-editing", "computer-use", "reframe", "ffmpeg"],

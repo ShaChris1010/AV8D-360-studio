@@ -47,7 +47,7 @@ Studio safety:
 - Studio 6.0.4 renamed "Media page / Project page" to "media editing mode / project editing mode".
 
 House rules (full text, reasons and checks in `references/house_rules.md`):
-- C01 Forward only: no reverse, no loop-replay to pad length; lengthen by shooting or generating more.
+- C01 Forward only: no reverse, no loop-replay to pad length; lengthen by shooting or generating more. Sole narrative exception: a locked-off lip-sync base plate (see house_rules).
 - C02 Crop is fine, distortion never.
 - C03 No blurred-background padding (only behind-the-scenes phone clips).
 - C04 People complete (head and feet); the camera holder needs only the head.
@@ -69,7 +69,7 @@ House rules (full text, reasons and checks in `references/house_rules.md`):
 - C20 Acceptance checks content structure, not only numbers.
 - C21 After each finished video task ask about leftover intermediates; never original footage.
 - C22 Never push video through chat tools or make a phone version; uploads are private.
-- C23 No loudnorm on final mixes: measure, fixed gain, alimiter; -14 LUFS, true peak <= -1.5 dBTP.
+- C23 No loudnorm on final mixes or single stems (voice included): measure, fixed gain, alimiter; -14 LUFS, true peak <= -1.5 dBTP.
 - C24 Thumbnail type and colour follow the mood; offer 2-3 variants.
 - C25 Quick preview before heavy renders; a spec change means kill and rerun.
 - C26 Use generation quotas when they reset; upload privately as soon as a build is done.

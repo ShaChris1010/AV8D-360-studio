@@ -114,6 +114,10 @@ Measured with an onset-phase grid, not the beat tracker (see `selection_review.m
 
 Rules of thumb (see `editing_grammar.md`): hard cuts carry 80 %+ of an edit; no three flashy transitions in a row; give each fast transition a matching whoosh in post (`audio_sfx_music.md`); in a 360 (2:1) deliverable prefer hard cuts and slow dissolves - fast spins in a headset cause discomfort.
 
+## A soft blur-and-push dissolve made outside Studio
+
+For two shots with different viewpoints, where a plain cross-dissolve looks like a ghosted double exposure, build the transition frame by frame in a script: the outgoing picture zooms in about 7 % while blurring up to a Gaussian sigma of about 26, the incoming picture starts at the same zoom and blur and settles back to sharp, and the two overlap with ease-in-out weights. Length 1.5-1.8 s works for an opening, a section change and an end card. Place the transition only on a frozen frame or other stretch with no speech (hold the last and first frames long enough for this), and if a subtitle would run into the start of the transition, end it early; check by listing the transition ranges and confirming no subtitle overlaps them. Render the frames into a fresh folder and assemble with `-frames:v n` (see `ffmpeg_pitfalls.md`, section 1).
+
 ## Building a transition from keyframes instead
 
 When the library item does not fit, or the clips are not both 360:

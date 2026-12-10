@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.3.1 - unreleased
+
+- `ai_generated_shots.md`: cloud lip sync one segment at a time with retries, a longer wait limit and a size-greater-than-zero check on skip-if-exists; padding returned pieces with `tpad` instead of `-shortest`; cutting long speech at sentence boundaries with dynamic programming, a spend floor, and medium-or-closer framing; upscaling stills from a 1376x768 image tool (Topaz Standard V2, or a 4K image-edit regeneration for empty scenes, API edit endpoint when the web tool refuses) alongside the existing Proteus note; fake text in generated props; stating hair colour when asking for a "younger" look; free 1080p download card order and slow-down to measured length; measured open-source image-to-video and lip-sync results as conclusions.
+- `tools_landscape.md`: hands-on numbers for local open-source image-to-video and lip sync, replacing the general "below the 1080p bar" wording with measurements.
+- `ffmpeg_pitfalls.md`: leftover numbered frames read by `-i x_%03d.png`; `adelay` audio truncated inside a large overlay graph; cross-reference for the lip-sync `-shortest` trim.
+- `audio_sfx_music.md`: order of operations for a speech-led mix (voice level first, effects after, music at about -24 LUFS with a 9 dB duck, limiter only), written to agree with C23 (no `loudnorm`).
+- `workflow_evidence.md`: per-frame difference scan for a picture that must not appear.
+- `transitions.md`: a blur-and-push soft transition built frame by frame, placed only on speech-free holds.
+- `directing_grammar.md`: simulated incoming-call opening with a generic interface and a self-made ringtone.
+- `voiceover_subtitles.md`: new section 2.5 on stray TTS pauses, sentence-by-sentence synthesis, ASR check of short phrases, pYIN for pitch, F0-keeping voice conversion (consented voices only) and the similarity-score caveat, and a `rubberband` recipe for a younger-sounding voice.
+- `house_rules.md` and SKILL.md Hard rules: C01 gains a narrow exception for a locked-off lip-sync base plate (forward-then-reversed joins allowed only when the camera is fixed, the subject barely moves and the mouth is regenerated); C23 now states that it covers single stems, a voice-only track included, not only the final mix. `audio_sfx_music.md` matches.
+- Plugin version 0.3.1.
+
 ## 0.3.0 - unreleased
 
 - Two more pipelines join the single video entry point. SKILL.md gains a "Pick the pipeline first" section ahead of the Workflow and two Reference map rows; the description adds Chinese triggers for narrated folk-tale story videos and screen-demo tutorial storyboards and stays under the 1024-character limit. Hard rules unchanged.

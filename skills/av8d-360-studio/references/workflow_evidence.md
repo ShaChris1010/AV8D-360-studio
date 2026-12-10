@@ -103,6 +103,7 @@ All files below are in `references/`. Read the one you need for your situation b
   2. For every cut point, grab dense frames, 1 second before and after the boundary, one frame every 0.2 s; grab more where transitions are dense.
   3. Measurement-type acceptance uses scripts (true peak <= -1 dBTP, narration zero overlap, overlay head-cover rate, single-frame jumps, beat alignment).
   4. Report in three categories: observation / inference / unknown, each item with an evidence ID, and maintain a finding ledger.
+  5. When a specific wrong picture must not appear anywhere (a closing card leaking into the opening, a previous version's frame), scan every frame of the suspect range and compute its difference from that picture; sampling a few frames misses a 0.25 s leak. In one case the leaking frames scored about 0.3 and normal frames about 20, so a threshold between the two separates them cleanly, and a single zero-hit scan over all frames is the acceptance evidence.
 - Gate: grade findings (P0 blocks, P1 fixed within scope, P2 introduced this time blocks delivery, others deferred), re-render at most 3 times (the video-use cap); after each re-render, use a new verification agent, not the same one.
 - Maps to catalog: all QA entries, `failure_modes.md`.
 - Why swap people: an agent verifying itself is biased toward saying there is no problem (Matt Penny's experience; everestchris6's prompt says "the builder never judges its own work").
