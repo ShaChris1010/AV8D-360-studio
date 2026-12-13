@@ -23,7 +23,7 @@ Paths are relative to this skill's folder. The hard rules below apply to every p
 
 Paths (`scripts/`, `references/`) are relative to this skill's folder. Run scripts with the machine's Python launcher (`python`, `python3` or `py`).
 
-1. **Brief.** Ask only what you cannot infer: deliverables (16:9 / 9:16 / 1:1 / 360), length, mood and tempo (`references/editing_grammar.md`), music source (C09), must-include moments, text language, whether the whole edit is done in Studio or mastered locally (H3). Agree a short shot list.
+1. **Brief.** Ask only what you cannot infer: deliverables (16:9 / 9:16 / 1:1 / 360), length, mood and tempo (`references/editing_grammar.md`), music source (C09), must-include moments, text language, **on-screen text style and font pair (ask every video; show rendered options, see `references/typography.md`)**, whether the whole edit is done in Studio or mastered locally (H3). Agree a short shot list.
 1b. **Direct.** Read `references/directing_grammar.md`; write a chapter plan: **quantity**, **ruler** (a real object, ideally a whole person), **reveal move** (1.5-2.5 s), **intensity knob** (cut density or move amplitude), the chapter's look and the ending. Sort footage into **reframe-able** (static or slow camera) and **already-moving** (lock direction only, add no moves). Parallax moves go to `references/capture_checklist.md`. Studio behaviours listed as untested in the references stay untested until tried.
 2. **Environment.** `python scripts/av8d_env.py --json`; `scripts/studio_labels.py` translates labels into the UI language.
 3. **Inspect footage.** `python scripts/probe_media.py <files> --json` (insv / LRV / insp / flat / equirect, 10-bit HLG, missing audio or 360 metadata).
@@ -34,7 +34,7 @@ Paths (`scripts/`, `references/`) are relative to this skill's folder. Run scrip
    - transitions, effects, text, music per `references/transitions.md`, `references/effects_filters.md`, `references/audio_sfx_music.md`; vertical shorts per `references/shorts_collage.md`;
    - export a short **Mark area** test first for anything that only shows after export (speed, Motion Blur, interpolation); heavy renders only after a `--quick` preview (C25).
 5. **Export** per `references/formats_export.md`.
-6. **Post (only if needed)** per `references/post_ffmpeg.md`: `post_audio.py` (SFX over music, ducking, loudness), `post_fx.py` (reverse, freeze), `spatial_meta.py` (360 metadata). Narration and subtitles: `references/voiceover_subtitles.md`.
+6. **Post (only if needed)** per `references/post_ffmpeg.md`: `post_audio.py` (SFX over music, ducking, loudness), `post_fx.py` (reverse, freeze), `spatial_meta.py` (360 metadata), `caption_cards.py` (animated caption cards with open-source fonts, `references/typography.md`). Narration and subtitles: `references/voiceover_subtitles.md`.
 7. **Verify.** `qa_sheet.py` contact sheets at every caption, transition and join (+-0.4 s); `probe_media.py` on the final file; loudness per C23; content check on the file itself (spectrogram, frames, boundary frames: C20). Numeric plan check (starting points): holds about 40 % of runtime (vertical about 20 %); special transitions only at chapter joints or event points, hard cuts at least 80 % (85 % in the anime sample); peak runs both intensity knobs 2-3 s at most; no more than 3 flashes in any second. Tell the user exactly what was checked; never claim success from an export dialog alone.
 8. **Deliver.** Clickable local path, one original file, no phone version, private uploads only (C22); ask once about leftover intermediates (C21); record rejections and blacklist entries.
 
@@ -89,6 +89,7 @@ House rules (full text, reasons and checks in `references/house_rules.md`):
 | `references/editing_grammar.md` | Pacing, shot length, transition mix, standing rulings |
 | `references/transitions.md` | Picking a Studio transition; same-frame cuts |
 | `references/effects_filters.md` | Effects, filters, color, stickers, text, title and lyric cards |
+| `references/typography.md` | Caption card styles, copywriting, placement, open-source font pairs, `fetch_fonts.py`, `caption_cards.py`, film end-title reference |
 | `references/shorts_collage.md` | Vertical shorts and the seven collage techniques |
 | `references/audio_sfx_music.md` | Music, SFX, licensing, speech ducking, loudness |
 | `references/formats_export.md` | Input formats, flat vs 360 export, metadata |

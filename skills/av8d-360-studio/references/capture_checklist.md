@@ -52,3 +52,5 @@ Rise, pull-away, pass-by, orbit, follow, dolly zoom. FOV plus Distance gives onl
 - **People in the 360 frame**: keep them far enough or the view wide enough that the whole body fits; interactions with someone behind a rear-mounted camera (waves, V-signs) happen at the back: note the time and place when it occurs.
 - **Eating shots**: shoot the food going into the mouth and get close enough that the food is recognisable; repeat several times (C19).
 - **Record a GPX track on the phone** all trip (every minute) if place names matter later; the camera usually has no GPS.
+- **Leave room for words**: when a moment will carry a caption, keep one side of the frame empty (sky, plain wall) for a beat; the film end-title reference in `typography.md` explains why.
+- **Interaction details get their own shot**: a wave, a horn tap, a high-beam flash. Note the time at once. In the edit, give them a push-in or a cut to the detail (the dash indicator, the hand), not only the wide view.
